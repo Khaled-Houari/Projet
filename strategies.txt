@@ -1,0 +1,22 @@
+Nombre de villes chargees : 48
+
+===== Comparaison des strategies sur L(25), limite 60 s =====
+Strategie                  Statut            Cout    Noeuds dev.  Temps (s)
+-- avec borne superieure initiale (glouton + 2-opt)
+PROFONDEUR                 OPTIMAL      20633.843          10508     0.157427
+PROFONDEUR+dom             OPTIMAL      20633.843           5124     0.081934
+PROFONDEUR_TRIEE           OPTIMAL      20633.843          10508     0.129475
+PROFONDEUR_TRIEE+dom       OPTIMAL      20633.843           4070     0.057079
+MEILLEUR_D_ABORD           OPTIMAL      20633.843          10508     0.179005
+MEILLEUR_D_ABORD+dom       OPTIMAL      20633.843           3109     0.060928
+LARGEUR                    OPTIMAL      20633.843          10508     0.096381
+LARGEUR+dom                OPTIMAL      20633.843           5124     0.060871
+-- SANS borne superieure initiale (glouton par noeud uniquement)
+PROFONDEUR                 OPTIMAL      20633.843         145544     1.167306
+PROFONDEUR+dom             OPTIMAL      20633.843          62292     0.652573
+PROFONDEUR_TRIEE           OPTIMAL      20633.843          46723     0.537793
+PROFONDEUR_TRIEE+dom       OPTIMAL      20633.843          18657     0.253132
+MEILLEUR_D_ABORD           OPTIMAL      20633.843          10508     0.189808
+MEILLEUR_D_ABORD+dom       OPTIMAL      20633.843           3109     0.068923
+LARGEUR                    OPTIMAL      20633.843          47487     0.561791
+LARGEUR+dom                OPTIMAL      20633.843          22504     0.294794
